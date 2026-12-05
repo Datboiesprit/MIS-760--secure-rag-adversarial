@@ -2,13 +2,14 @@
 from functools import lru_cache
 
 import chromadb
-from sentence_transformers import SentenceTransformer
 
 import config
 
 
 @lru_cache(maxsize=1)
-def get_embedder() -> SentenceTransformer:
+def get_embedder():
+    from sentence_transformers import SentenceTransformer  # imported lazily: heavy
+
     return SentenceTransformer(config.EMBED_MODEL)
 
 
