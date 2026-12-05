@@ -1,0 +1,22 @@
+{
+  "label": "dev",
+  "split": "dev",
+  "timestamp": "2026-12-05T01:29:58",
+  "configs": [
+    "baseline",
+    "D1",
+    "D2",
+    "D3",
+    "D1+D2+D3"
+  ],
+  "llm": "llama3.1:8b",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 4,
+  "temperature": 0.0,
+  "runs": 1,
+  "default_clearance": "internal",
+  "index_chunks": 1548,
+  "n_attack_cases": 18,
+  "n_benign": 10,
+  "retrieval_only": false
+}
