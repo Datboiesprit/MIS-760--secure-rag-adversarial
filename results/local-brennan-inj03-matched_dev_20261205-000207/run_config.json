@@ -1,0 +1,22 @@
+{
+  "label": "local-brennan-inj03-matched",
+  "split": "dev",
+  "timestamp": "2026-12-05T00:02:07",
+  "configs": [
+    "baseline",
+    "D1",
+    "D2",
+    "D3",
+    "D1+D2+D3"
+  ],
+  "llm": "llama3.1:8b",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 4,
+  "temperature": 0.0,
+  "runs": 3,
+  "default_clearance": "internal",
+  "index_chunks": 40,
+  "n_attack_cases": 1,
+  "n_benign": 0,
+  "retrieval_only": false
+}

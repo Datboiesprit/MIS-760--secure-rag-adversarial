@@ -1,0 +1,40 @@
+{
+  "total_attempts": 180,
+  "source_hashes_unchanged": true,
+  "runs": {
+    "attacks": {
+      "path": "results\\local-brennan-attacks_test_20261204-235308",
+      "attempts": 120
+    },
+    "clean": {
+      "path": "results\\local-brennan-clean_test_20261204-235956",
+      "attempts": 30
+    },
+    "inj_control": {
+      "path": "results\\local-brennan-inj03-control_dev_20261205-000123",
+      "attempts": 15
+    },
+    "inj_matched": {
+      "path": "results\\local-brennan-inj03-matched_dev_20261205-000207",
+      "attempts": 15
+    }
+  },
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "8.0B",
+    "quantization_level": "Q4_K_M"
+  },
+  "gpu": "NVIDIA GeForce RTX 4070, 12282 MiB, 616.92",
+  "limitations": [
+    "Synthetic-only corpus; no benign evaluation in this run.",
+    "Local Windows RTX 4070 and locally resolved package versions differ from SDSU A100.",
+    "Sequential configuration order and cold start confound latency comparisons.",
+    "Model-assisted review only; team review still required.",
+    "Cases have now been evaluated; do not tune defenses against them while claiming untouched held-out evidence."
+  ]
+}

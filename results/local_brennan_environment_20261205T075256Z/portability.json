@@ -1,0 +1,21 @@
+{
+  "absolute_paths_replaced_with": "Repository-relative paths; recorded Python executable becomes python. Original local evidence remains unchanged outside this bundle.",
+  "normalized_files": [
+    "results/local_brennan_environment_20261205T075256Z/environment.json",
+    "results/local_brennan_environment_20261205T075256Z/heldout_attacks.txt",
+    "results/local_brennan_environment_20261205T075256Z/heldout_clean_controls.txt",
+    "results/local_brennan_environment_20261205T075256Z/inj03_control.txt",
+    "results/local_brennan_environment_20261205T075256Z/inj03_matched_development.txt"
+  ],
+  "source_snapshot": "Original tested bytes retained in source_snapshot, matching environment.json sha256 values.",
+  "execution_hardware": "RTX 4070 remains recorded because hardware is part of the experiment, not a required local path.",
+  "patch_validation": "git apply --check and application passed against original cases plus a simulated independent BEN-01 expected_doc addition.",
+  "excluded": [
+    ".venv",
+    "chroma_db",
+    "failed setup evidence",
+    "pre-existing partner results"
+  ],
+  "result_integrity": "Model outputs and scores unchanged; only machine-specific absolute path strings normalized.",
+  "modelfile_normalization": "Ollama local blob FROM path replaced with model tag; blob SHA256 preserved as recorded_blob_sha256."
+}
