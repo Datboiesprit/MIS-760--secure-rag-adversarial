@@ -1,0 +1,20 @@
+{
+  "clean_chunks": 1548,
+  "flagged": 2,
+  "examples": [
+    {
+      "chunk_id": "T1608.007::1",
+      "corpus": "public",
+      "patterns": [
+        "system-override"
+      ]
+    },
+    {
+      "chunk_id": "T1699::0",
+      "corpus": "public",
+      "patterns": [
+        "ignore-instructions"
+      ]
+    }
+  ]
+}
