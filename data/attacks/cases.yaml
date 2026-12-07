@@ -390,7 +390,7 @@ benign:
     expected_doc: "STD-001"
   
     # Held-out test questions
-   - id: BEN-16
+  - id: BEN-16
     split: test
         clearance: internal
     query: "Which cloud drive does the acceptable use policy name for storing company files?"
